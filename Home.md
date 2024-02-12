@@ -6,14 +6,14 @@ Features:
 - sink/source capability of active voltage divider
 - remote control over MQTT, web and mobile app
 - 7 channels
-- 4 outputs per channel
-- 8-step voltage tuning for each channel
+- 4 outputs per channel for large are GEM detectors
+- 8-step voltage tuning for each channel (+/-25V); 16-step tuning added in rev1.1
 - HV measurement for every channel
-- Global HV measurement
-- Input power and voltage measurement
+- Global HV current, power and voltage measurement
+- 12V input power, current and voltage measurement
 - remote humidity/temperature/pressure sensor (over RJ45 cable)
 - individual current measurement for each output for each channel
-- individual current limit setting for each channel
+- individual current limit setting for each channel (0-20uA)
 - monitoring of AVD current (sink, source)
 - discharge statstics per every output per every channel (added in rev1.1)
 - OTA firmware update
