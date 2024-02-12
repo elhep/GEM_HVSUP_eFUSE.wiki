@@ -1,4 +1,5 @@
 This is the seven-channel power supply for triple GEM detectors.
+
 Features:
 
 - 7 pluggable channels with 20kV isolation DC/DC converters
