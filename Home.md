@@ -1,21 +1,24 @@
-This is 7 channel power supply for tripple GEM detectors.
+This is the seven-channel power supply for triple GEM detectors.
 Features:
 
-- integrated 6kV 6W supply DC/DC converter
-- single 12V operation
-- sink/source capability of active voltage divider
-- remote control over MQTT, web and mobile app
 - 7 channels
 - 4 outputs per channel for large are GEM detectors
-- 8-step voltage tuning for each channel (+/-25V); 16-step tuning added in rev1.1
+- integrated 6kV 6W supply DC/DC converter
+- single 12V operation; 4-pin Molex ATX-type connector
+- 10/100/1000T Ethernet control interface based on Raspberry PI
+- sink/source capability of the active voltage divider (PNP+NPN AVD)
+- remote control over MQTT, web and mobile app
+- 8-step voltage tuning for each channel (+/- ~25V); 16-step tuning will be added in rev1.1
 - HV measurement for every channel
-- Global HV current, power and voltage measurement
+- Global HV current and voltage measurement
 - 12V input power, current and voltage measurement
+- 5V internal rail power, current and voltage measurement
 - remote humidity/temperature/pressure sensor (over RJ45 cable)
-- individual current measurement for each output for each channel
-- individual current limit setting for each channel (0-20uA)
+- current measurement for each output for each channel; 28 in total
+- current limit setting for each channel (0-30uA); 28 in total
 - monitoring of AVD current (sink, source)
-- discharge statstics per every output per every channel (added in rev1.1)
+- discharge statistics per every output per every channel (will be added in rev1.1)
+- programmable discharge statistics threshold for every channel
 - OTA firmware update
 - embedded database and visualisation
 
