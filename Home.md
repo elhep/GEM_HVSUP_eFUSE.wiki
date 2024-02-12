@@ -14,7 +14,7 @@ Features:
 - Global HV current and voltage measurement
 - 12V input power, current and voltage measurement
 - 5V internal rail power, current and voltage measurement
-- remote humidity/temperature/pressure sensor (over RJ45 cable)
+- remote humidity/temperature/pressure sensor (external sensor over RJ45 cable)
 - current measurement for each output for each channel; 28 in total
 - current limit setting for each channel (0-30uA); 28 in total
 - monitoring of AVD current (sink, source)
