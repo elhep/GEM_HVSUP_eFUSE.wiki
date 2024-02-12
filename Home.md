@@ -2,8 +2,8 @@ This is the seven-channel power supply for triple GEM detectors.
 
 Features:
 
-- 7 pluggable channels with 20kV isolation DC/DC converters
-- 4 outputs per channel for large are GEM detectors
+- 7 pluggable channels with 20kV isolation DC/DC converters and ESP32 MCU
+- 4 outputs per channel for large area GEM detectors
 - integrated 6kV 6W supply DC/DC converter
 - single 12V operation; 4-pin Molex ATX-type connector
 - 10/100/1000T Ethernet control interface based on Raspberry PI
